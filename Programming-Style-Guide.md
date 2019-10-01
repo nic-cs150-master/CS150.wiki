@@ -2,9 +2,9 @@ This is the CS150 programming style guide. This is the standard coding style for
 
 We are aware that there are different coding styles out there. However, we find these practices adhering mostly to what is common to most C++ programmers.
 
-Header Comment
+[Header Comment](#header-comment)
+[Branching](#branching)
 
-[create an anchor](#anchors-in-markdown)
 # Header Comment
 All C++ source files need a header comment
 
