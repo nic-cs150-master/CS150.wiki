@@ -14,3 +14,41 @@ int main()
 
 }
 ```
+
+# Branching
+
+## if Statement
+```cpp
+if (<condition>
+{
+
+}
+```
+
+## if-else Statement
+```cpp
+if (<condition>
+{
+
+}
+else
+{
+
+}
+```
+
+## if/else if/else Statement
+```cpp
+if (<condition>
+{
+
+}
+else if (<condition>)
+{
+
+}
+else
+{
+
+}
+```
