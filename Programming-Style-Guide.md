@@ -2,9 +2,11 @@ This is the CS150 programming style guide. This is the standard coding style for
 
 We are aware that there are different coding styles out there. However, we find these practices adhering mostly to what is common to most C++ programmers.
 
-[Header Comment](#header-comment) \
-[Branching](#branching) \
-    [if/else Statement](#ifelse-statement)
+* [Header Comment](#header-comment)
+* [Branching](#branching)
+    * [if Statement](#if-statement)
+    * [if/else Statement](#ifelse-statement)
+    * [if/else if/else Statement](#ifelse-ifelse-statement)
 
 # Header Comment
 All C++ source files need a header comment
