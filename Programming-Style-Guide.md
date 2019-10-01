@@ -19,7 +19,7 @@ int main()
 
 ## if Statement
 ```cpp
-if (<condition>
+if (<condition>)
 {
 
 }
@@ -27,7 +27,7 @@ if (<condition>
 
 ## if-else Statement
 ```cpp
-if (<condition>
+if (<condition>)
 {
 
 }
@@ -39,7 +39,7 @@ else
 
 ## if/else if/else Statement
 ```cpp
-if (<condition>
+if (<condition>)
 {
 
 }
