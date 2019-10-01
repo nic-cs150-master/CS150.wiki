@@ -2,7 +2,7 @@ This is the CS150 programming style guide. This is the standard coding style for
 
 We are aware that there are different coding styles out there. However, we find these practices adhering mostly to what is common to most C++ programmers.
 
-[Header Comment](#header-comment)
+[Header Comment](#header-comment) \
 [Branching](#branching)
 
 # Header Comment
