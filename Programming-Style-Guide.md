@@ -6,6 +6,9 @@ We are aware that there are different coding styles out there. However, we find 
 All C++ source files need a header comment
 
 ```cpp
+// <Name of Student>
+// <Description of the program>
+// <Date Created>
 int main()
 {
 
