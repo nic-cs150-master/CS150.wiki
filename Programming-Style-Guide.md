@@ -4,7 +4,7 @@ We are aware that there are different coding styles out there. However, we find 
 
 [Header Comment](#header-comment) \
 [Branching](#branching) \
-[if/else Statement](##ifelse-statement)
+[if/else Statement](#if/else-statement)
 
 # Header Comment
 All C++ source files need a header comment
